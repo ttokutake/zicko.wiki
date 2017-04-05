@@ -59,7 +59,9 @@ print(i)
 ```
 # single lines
 
-#z print("hello zicko")
+echo 'hello world from bash!'
+
+#z print("hello world from zicko!")
 ```
 
 ## usage
