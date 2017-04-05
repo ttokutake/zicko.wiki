@@ -59,3 +59,14 @@ print(i)
 
 #z print("hello zicko")
 ```
+
+## usage
+
+* `$ zicko source.zi`
+  * compile and execute
+
+* `$ zicko --pure source.zi`
+  * compile and execute but expect pure zicko syntax source
+
+* `$ zicko --build source.zi`
+  * compile and output bash-formed script to stdout
