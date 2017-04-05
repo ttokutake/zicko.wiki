@@ -38,7 +38,7 @@ func identifier (type*) type, ... {
 }
 ```
 
-## exmaples
+## examples
 
 ```
 # multiple lines
