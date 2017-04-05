@@ -18,7 +18,7 @@ if expr {
     statement | expr
 }
 
-for(...) {
+for ... {
 
 }
 
