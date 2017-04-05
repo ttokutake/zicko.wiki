@@ -37,3 +37,25 @@ func identifier (type*) type, ... {
     return expr*
 }
 ```
+
+## exmaples
+
+```
+# multiple lines
+
+#zicko
+func test(s string) int {
+  print(s)
+  return 0
+}
+
+var s = 'hello zicko'
+var i = test(s)
+print(i)
+#done
+```
+```
+# single lines
+
+#z print("hello zicko")
+```
