@@ -29,7 +29,7 @@ match expr {
 
 var a, b = expr, expr
 
-const a = expr
+const c = expr
 
 func identifier (type*) type, ... {
     statement | expr
