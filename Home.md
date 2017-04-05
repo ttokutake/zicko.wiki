@@ -43,13 +43,15 @@ func identifier (type*) type, ... {
 ```
 # multiple lines
 
+echo 'hello world from bash!'
+
 #zicko
 func test(s string) int {
   print(s)
   return 0
 }
 
-var s = 'hello zicko'
+var s = 'hello world from zicko!'
 var i = test(s)
 print(i)
 #done
