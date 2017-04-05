@@ -3,13 +3,13 @@ Welcome to the zicko wiki!
 ## rough idea of grammer
 
 ```
-var s string
-var i int 
-var s string[]
-var i int[]
+var s1 string
+var i1 int 
+var s2 string[]
+var i2 int[]
 var m map(string, any)
 
-var s // string if type is omit
+var s3 // string if type is omit
 
 print(s)
 println(s)
